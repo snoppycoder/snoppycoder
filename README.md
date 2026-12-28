@@ -94,6 +94,20 @@ My goal is to build software that is not only functional and scalable, but also 
 
 ---
 
+### 🎓 Education & Community
+
+- 🎓 **Addis Ababa University** — Software Engineering
+- 💻 **A2SV — Generation 6 (G6)** — Competitive Programming & Algorithmic Problem Solving
+
+Through A2SV, I'm strengthening my foundations in:
+- Data Structures and Algorithms
+- Advanced Problem Solving
+- Algorithm Design and Optimization
+- Technical Interview Preparation
+- Collaborative Software Engineering
+
+---
+
 ## 📊 GitHub
 
 [![GitHub Profile](https://github-readme-stats.vercel.app/api?username=snoppycoder&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/snoppycoder)
@@ -101,6 +115,7 @@ My goal is to build software that is not only functional and scalable, but also 
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=snoppycoder&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/snoppycoder)
 
 ---
+
 
 ## 🌐 Connect With Me
 
